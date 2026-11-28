@@ -4,12 +4,12 @@
     "owner": "geraltschwarzenegger-svg",
     "repo": "noxyholmes/myTierAnime",
     "branch": "main",
-    "updatedAt": "2026-11-28T07:11:04.337Z",
+    "updatedAt": "2026-11-28T07:15:49.684Z",
     "activeMode": "emblems-realism",
     "bgImage": "backgrounds/1792058756499____________________________________.png",
     "bgDim": 65,
     "bgBlur": 5,
-    "revision": 429,
+    "revision": 430,
     "bgBlobSha": "1de942c76368b8d317071e794ae55fed35d163ad",
     "bgMime": "image/png",
     "bgmVolume": 10,
@@ -1882,6 +1882,92 @@
           ]
         },
         {
+          "uid": "anime-1792505575377",
+          "updatedAt": 1795850149659,
+          "kind": "TV Сериал",
+          "title": "Военная хроника маленькой девочки",
+          "origTitle": "Youjo Senki",
+          "year": 2017,
+          "studio": "NUT",
+          "studios": [
+            "NUT"
+          ],
+          "poster": "posters/1792505554130_ec95f86ba08e999fe7269351fe12710e.jpeg",
+          "posterBlobSha": "091b3ddb300c77865df0e60f3d3c0e2d0e82edad",
+          "genres": [
+            "Приключения",
+            "Фэнтези",
+            "Магия",
+            "Современное фэнтези",
+            "Параллельный мир",
+            "Экшен",
+            "Альтернативная история",
+            "Война",
+            "Военная тематика",
+            "Исэкай",
+            "Альтернативная реальность",
+            "Сверхъестественное",
+            "Комедия"
+          ],
+          "comment": "",
+          "seasons": [
+            {
+              "title": "Сезон 1",
+              "type": "TV Сериал",
+              "releaseYear": 2017,
+              "episodes": 12,
+              "epMinutes": 24,
+              "date": "03.2026",
+              "note": ""
+            },
+            {
+              "title": "Фильм",
+              "type": "Фильм",
+              "releaseYear": 2019,
+              "episodes": 1,
+              "epMinutes": 100,
+              "date": "03.2026",
+              "note": ""
+            },
+            {
+              "title": "ONA - Операция «Паста в пустыне»",
+              "type": "ONA",
+              "releaseYear": 2021,
+              "episodes": 1,
+              "epMinutes": 17,
+              "date": "03.2026",
+              "note": ""
+            },
+            {
+              "title": "Сезон 2",
+              "type": "TV Сериал",
+              "releaseYear": 2026,
+              "episodes": 12,
+              "epMinutes": 24,
+              "date": "25.11.2026",
+              "note": ""
+            }
+          ],
+          "watched": [
+            {
+              "date": "03.2026",
+              "note": "Сезон 1"
+            },
+            {
+              "date": "03.2026",
+              "note": "Фильм"
+            },
+            {
+              "date": "03.2026",
+              "note": "ONA - Операция «Паста в пустыне»"
+            },
+            {
+              "date": "25.11.2026",
+              "note": "Сезон 2"
+            }
+          ]
+        },
+        {
           "uid": "anime-1792083888148",
           "kind": "TV Сериал",
           "title": "Вайолет Эвергарден",
@@ -2395,79 +2481,6 @@
             {
               "date": "31.05.2026",
               "note": "Сезон 1"
-            }
-          ]
-        },
-        {
-          "uid": "anime-1792505575377",
-          "updatedAt": 1792505575377,
-          "kind": "TV Сериал",
-          "title": "Военная хроника маленькой девочки",
-          "origTitle": "Youjo Senki",
-          "year": 2017,
-          "studio": "NUT",
-          "studios": [
-            "NUT"
-          ],
-          "poster": "posters/1792505554130_ec95f86ba08e999fe7269351fe12710e.jpeg",
-          "posterBlobSha": "091b3ddb300c77865df0e60f3d3c0e2d0e82edad",
-          "genres": [
-            "Приключения",
-            "Фэнтези",
-            "Магия",
-            "Современное фэнтези",
-            "Параллельный мир",
-            "Экшен",
-            "Альтернативная история",
-            "Война",
-            "Военная тематика",
-            "Исэкай",
-            "Альтернативная реальность",
-            "Сверхъестественное",
-            "Комедия"
-          ],
-          "comment": "",
-          "seasons": [
-            {
-              "title": "Сезон 1",
-              "type": "TV Сериал",
-              "releaseYear": 2017,
-              "episodes": 12,
-              "epMinutes": 24,
-              "date": "03.2026",
-              "note": ""
-            },
-            {
-              "title": "Фильм",
-              "type": "Фильм",
-              "releaseYear": 2019,
-              "episodes": 1,
-              "epMinutes": 100,
-              "date": "03.2026",
-              "note": ""
-            },
-            {
-              "title": "ONA - Операция «Паста в пустыне»",
-              "type": "ONA",
-              "releaseYear": 2021,
-              "episodes": 1,
-              "epMinutes": 17,
-              "date": "03.2026",
-              "note": ""
-            }
-          ],
-          "watched": [
-            {
-              "date": "03.2026",
-              "note": "Сезон 1"
-            },
-            {
-              "date": "03.2026",
-              "note": "Фильм"
-            },
-            {
-              "date": "03.2026",
-              "note": "ONA - Операция «Паста в пустыне»"
             }
           ]
         },
