@@ -4,12 +4,12 @@
     "owner": "geraltschwarzenegger-svg",
     "repo": "noxyholmes/myTierAnime",
     "branch": "main",
-    "updatedAt": "2026-11-28T11:43:06.457Z",
+    "updatedAt": "2026-11-30T17:25:14.152Z",
     "activeMode": "emblems-realism",
     "bgImage": "backgrounds/1792058756499____________________________________.png",
     "bgDim": 65,
     "bgBlur": 5,
-    "revision": 432,
+    "revision": 433,
     "bgBlobSha": "1de942c76368b8d317071e794ae55fed35d163ad",
     "bgMime": "image/png",
     "bgmVolume": 10,
@@ -2063,7 +2063,7 @@
         },
         {
           "uid": "anime-1795866002606",
-          "updatedAt": 1795866186416,
+          "updatedAt": 1796059514102,
           "kind": "TV Сериал",
           "title": "Рон Камонохаси: Невменяемый детектив",
           "origTitle": "Kamonohashi Ron no Kindan Suiri",
@@ -2100,7 +2100,7 @@
               "releaseYear": 2024,
               "episodes": 13,
               "epMinutes": 24,
-              "date": "",
+              "date": "30.11.2026",
               "note": ""
             }
           ],
@@ -2110,7 +2110,7 @@
               "note": "Сезон 1"
             },
             {
-              "date": "",
+              "date": "30.11.2026",
               "note": "Сезон 2"
             }
           ]
