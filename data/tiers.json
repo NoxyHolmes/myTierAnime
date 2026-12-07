@@ -4,12 +4,12 @@
     "owner": "geraltschwarzenegger-svg",
     "repo": "noxyholmes/myTierAnime",
     "branch": "main",
-    "updatedAt": "2026-12-07T10:46:36.553Z",
+    "updatedAt": "2026-12-07T21:14:39.922Z",
     "activeMode": "emblems-realism",
     "bgImage": "backgrounds/1792058756499____________________________________.png",
     "bgDim": 65,
     "bgBlur": 5,
-    "revision": 435,
+    "revision": 436,
     "bgBlobSha": "1de942c76368b8d317071e794ae55fed35d163ad",
     "bgMime": "image/png",
     "bgmVolume": 10,
@@ -1730,6 +1730,71 @@
             {
               "date": "12.07.2026",
               "note": "Сезон 1"
+            }
+          ]
+        },
+        {
+          "uid": "anime-1792504258102",
+          "updatedAt": 1796678079893,
+          "kind": "ONA",
+          "title": "Пощади меня, великий господин",
+          "origTitle": "Da Wang Rao Ming",
+          "year": 2021,
+          "studio": "Big Firebird Culture",
+          "studios": [
+            "Big Firebird Culture"
+          ],
+          "poster": "posters/1792504178730_2b8960fe7691edcd01c6c04491391763.jpeg",
+          "posterBlobSha": "697212f5901387a4fca68d8af79e4b52c7f3a842",
+          "genres": [
+            "Комедия",
+            "Приключения",
+            "Фэнтези",
+            "Экшен",
+            "Не японское"
+          ],
+          "comment": "",
+          "seasons": [
+            {
+              "title": "Сезон 1",
+              "type": "ONA",
+              "releaseYear": 2021,
+              "episodes": 12,
+              "epMinutes": 24,
+              "date": "04.09.2026",
+              "note": ""
+            },
+            {
+              "title": "Сезон 2",
+              "type": "ONA",
+              "releaseYear": 2023,
+              "episodes": 12,
+              "epMinutes": 24,
+              "date": "06.09.2026",
+              "note": ""
+            },
+            {
+              "title": "Сезон 3",
+              "type": "ONA",
+              "releaseYear": 2026,
+              "episodes": 12,
+              "epMinutes": 24,
+              "date": "08.12.2026",
+              "note": ""
+            }
+          ],
+          "watched": [
+            {
+              "date": "04.09.2026",
+              "note": "Сезон 1"
+            },
+            {
+              "date": "06.09.2026",
+              "note": "Сезон 2"
+            },
+            {
+              "date": "08.12.2026",
+              "note": "Сезон 3"
             }
           ]
         },
@@ -3522,71 +3587,6 @@
             },
             {
               "date": "10.10.2026",
-              "note": "Сезон 3"
-            }
-          ]
-        },
-        {
-          "uid": "anime-1792504258102",
-          "updatedAt": 1792504258102,
-          "kind": "ONA",
-          "title": "Пощади меня, великий господин",
-          "origTitle": "Da Wang Rao Ming",
-          "year": 2021,
-          "studio": "Big Firebird Culture",
-          "studios": [
-            "Big Firebird Culture"
-          ],
-          "poster": "posters/1792504178730_2b8960fe7691edcd01c6c04491391763.jpeg",
-          "posterBlobSha": "697212f5901387a4fca68d8af79e4b52c7f3a842",
-          "genres": [
-            "Комедия",
-            "Приключения",
-            "Фэнтези",
-            "Экшен",
-            "Не японское"
-          ],
-          "comment": "",
-          "seasons": [
-            {
-              "title": "Сезон 1",
-              "type": "ONA",
-              "releaseYear": 2021,
-              "episodes": 12,
-              "epMinutes": 24,
-              "date": "04.09.2026",
-              "note": ""
-            },
-            {
-              "title": "Сезон 2",
-              "type": "ONA",
-              "releaseYear": 2023,
-              "episodes": 12,
-              "epMinutes": 24,
-              "date": "06.09.2026",
-              "note": ""
-            },
-            {
-              "title": "Сезон 3",
-              "type": "ONA",
-              "releaseYear": 2026,
-              "episodes": 12,
-              "epMinutes": 24,
-              "date": "",
-              "note": ""
-            }
-          ],
-          "watched": [
-            {
-              "date": "04.09.2026",
-              "note": "Сезон 1"
-            },
-            {
-              "date": "06.09.2026",
-              "note": "Сезон 2"
-            },
-            {
-              "date": "",
               "note": "Сезон 3"
             }
           ]
