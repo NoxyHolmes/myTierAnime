@@ -4,12 +4,12 @@
     "owner": "geraltschwarzenegger-svg",
     "repo": "noxyholmes/myTierAnime",
     "branch": "main",
-    "updatedAt": "2026-12-22T08:27:23.581Z",
+    "updatedAt": "2026-12-22T08:29:51.766Z",
     "activeMode": "emblems-realism",
     "bgImage": "backgrounds/1792058756499____________________________________.png",
     "bgDim": 65,
     "bgBlur": 5,
-    "revision": 444,
+    "revision": 445,
     "bgBlobSha": "1de942c76368b8d317071e794ae55fed35d163ad",
     "bgMime": "image/png",
     "bgmVolume": 10,
@@ -2938,44 +2938,6 @@
           ]
         },
         {
-          "uid": "anime-1792527309899",
-          "updatedAt": 1792527309899,
-          "kind": "Фильм",
-          "title": "Укрась прощальное утро цветами обещания",
-          "origTitle": "Sayonara no Asa ni Yakusoku no Hana wo Kazarou",
-          "year": 2018,
-          "studio": "P.A. Works",
-          "studios": [
-            "P.A. Works"
-          ],
-          "poster": "posters/1792527264506_302e702b79717168ef4e927cc297690c.jpeg",
-          "posterBlobSha": "bbba0a6077ebaf927f0f86527f46e6ca9e46db9c",
-          "genres": [
-            "Сёнэн",
-            "Драма",
-            "Приключения",
-            "Фэнтези"
-          ],
-          "comment": "",
-          "seasons": [
-            {
-              "title": "Фильм",
-              "type": "Фильм",
-              "releaseYear": 2018,
-              "episodes": 1,
-              "epMinutes": 115,
-              "date": "03.2026",
-              "note": ""
-            }
-          ],
-          "watched": [
-            {
-              "date": "03.2026",
-              "note": "Фильм"
-            }
-          ]
-        },
-        {
           "uid": "anime-1792526256836",
           "updatedAt": 1792526256836,
           "kind": "Фильм",
@@ -5035,6 +4997,44 @@
           "watched": [
             {
               "date": "02.2026",
+              "note": "Фильм"
+            }
+          ]
+        },
+        {
+          "uid": "anime-1792527309899",
+          "updatedAt": 1797928191719,
+          "kind": "Фильм",
+          "title": "Укрась прощальное утро цветами обещания",
+          "origTitle": "Sayonara no Asa ni Yakusoku no Hana wo Kazarou",
+          "year": 2018,
+          "studio": "P.A. Works",
+          "studios": [
+            "P.A. Works"
+          ],
+          "poster": "posters/1792527264506_302e702b79717168ef4e927cc297690c.jpeg",
+          "posterBlobSha": "bbba0a6077ebaf927f0f86527f46e6ca9e46db9c",
+          "genres": [
+            "Сёнэн",
+            "Драма",
+            "Приключения",
+            "Фэнтези"
+          ],
+          "comment": "",
+          "seasons": [
+            {
+              "title": "Фильм",
+              "type": "Фильм",
+              "releaseYear": 2018,
+              "episodes": 1,
+              "epMinutes": 115,
+              "date": "03.2026",
+              "note": ""
+            }
+          ],
+          "watched": [
+            {
+              "date": "03.2026",
               "note": "Фильм"
             }
           ]
