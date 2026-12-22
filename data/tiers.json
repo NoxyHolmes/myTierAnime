@@ -4,12 +4,12 @@
     "owner": "geraltschwarzenegger-svg",
     "repo": "noxyholmes/myTierAnime",
     "branch": "main",
-    "updatedAt": "2026-12-22T08:27:00.519Z",
+    "updatedAt": "2026-12-22T08:27:08.259Z",
     "activeMode": "emblems-realism",
     "bgImage": "backgrounds/1792058756499____________________________________.png",
     "bgDim": 65,
     "bgBlur": 5,
-    "revision": 441,
+    "revision": 442,
     "bgBlobSha": "1de942c76368b8d317071e794ae55fed35d163ad",
     "bgMime": "image/png",
     "bgmVolume": 10,
@@ -4676,11 +4676,11 @@
         },
         {
           "uid": "anime-1797928020492",
-          "updatedAt": 1797928020492,
+          "updatedAt": 1797928028232,
           "kind": "TV Сериал",
           "title": "Шальной последний босс явился!",
           "origTitle": "Yasei no Last Boss ga Arawareta!",
-          "year": "",
+          "year": 2026,
           "studio": "WAO World",
           "studios": [
             "WAO World"
