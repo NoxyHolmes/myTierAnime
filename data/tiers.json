@@ -4,12 +4,12 @@
     "owner": "geraltschwarzenegger-svg",
     "repo": "noxyholmes/myTierAnime",
     "branch": "main",
-    "updatedAt": "2026-12-24T23:02:43.563Z",
+    "updatedAt": "2026-12-27T17:30:54.042Z",
     "activeMode": "emblems-realism",
     "bgImage": "backgrounds/1792058756499____________________________________.png",
     "bgDim": 65,
     "bgBlur": 5,
-    "revision": 452,
+    "revision": 453,
     "bgBlobSha": "1de942c76368b8d317071e794ae55fed35d163ad",
     "bgMime": "image/png",
     "bgmVolume": 10,
@@ -270,12 +270,15 @@
         },
         {
           "uid": "anime-1792141229581",
+          "updatedAt": 1798392653976,
           "kind": "TV Сериал",
           "title": "Чёрный клевер",
           "origTitle": "Black Clover",
           "year": 2017,
           "studio": "Studio Pierrot",
-          "score": 0,
+          "studios": [
+            "Studio Pierrot"
+          ],
           "poster": "posters/1792141107244_5e580b28609271950b6bc550fb16f392.jpg",
           "posterBlobSha": "8c057640f28101c5f2346e3335603c8eb104f826",
           "genres": [
@@ -313,7 +316,16 @@
               "title": "Сезон 2",
               "type": "TV Сериал",
               "releaseYear": 2026,
-              "episodes": 24,
+              "episodes": 13,
+              "epMinutes": 24,
+              "date": "26.12.2026",
+              "note": ""
+            },
+            {
+              "title": "Сезон 3",
+              "type": "TV Сериал",
+              "releaseYear": 0,
+              "episodes": 0,
               "epMinutes": 24,
               "date": "",
               "note": ""
@@ -329,8 +341,12 @@
               "note": "Фильм - Меч короля магов"
             },
             {
-              "date": "",
+              "date": "26.12.2026",
               "note": "Сезон 2"
+            },
+            {
+              "date": "",
+              "note": "Сезон 3"
             }
           ]
         },
