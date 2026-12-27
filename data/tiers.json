@@ -4,12 +4,12 @@
     "owner": "geraltschwarzenegger-svg",
     "repo": "noxyholmes/myTierAnime",
     "branch": "main",
-    "updatedAt": "2026-12-27T17:32:43.657Z",
+    "updatedAt": "2026-12-27T17:33:40.192Z",
     "activeMode": "emblems-realism",
     "bgImage": "backgrounds/1792058756499____________________________________.png",
     "bgDim": 65,
     "bgBlur": 5,
-    "revision": 455,
+    "revision": 456,
     "bgBlobSha": "1de942c76368b8d317071e794ae55fed35d163ad",
     "bgMime": "image/png",
     "bgmVolume": 10,
@@ -50,7 +50,8 @@
       "TOHO animation STUDIO",
       "WAO World",
       "ROLL2",
-      "Asahi Production"
+      "Asahi Production",
+      "Pierrot"
     ],
     "bgInline": ""
   },
@@ -271,14 +272,15 @@
         },
         {
           "uid": "anime-1792141229581",
-          "updatedAt": 1798392653976,
+          "updatedAt": 1798392820136,
           "kind": "TV Сериал",
           "title": "Чёрный клевер",
           "origTitle": "Black Clover",
           "year": 2017,
-          "studio": "Studio Pierrot",
+          "studio": "Studio Pierrot, Pierrot",
           "studios": [
-            "Studio Pierrot"
+            "Studio Pierrot",
+            "Pierrot"
           ],
           "poster": "posters/1792141107244_5e580b28609271950b6bc550fb16f392.jpg",
           "posterBlobSha": "8c057640f28101c5f2346e3335603c8eb104f826",
