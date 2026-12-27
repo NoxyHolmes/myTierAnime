@@ -4,12 +4,12 @@
     "owner": "geraltschwarzenegger-svg",
     "repo": "noxyholmes/myTierAnime",
     "branch": "main",
-    "updatedAt": "2026-12-27T17:32:22.409Z",
+    "updatedAt": "2026-12-27T17:32:43.657Z",
     "activeMode": "emblems-realism",
     "bgImage": "backgrounds/1792058756499____________________________________.png",
     "bgDim": 65,
     "bgBlur": 5,
-    "revision": 454,
+    "revision": 455,
     "bgBlobSha": "1de942c76368b8d317071e794ae55fed35d163ad",
     "bgMime": "image/png",
     "bgmVolume": 10,
@@ -4444,7 +4444,7 @@
         },
         {
           "uid": "anime-1798392742351",
-          "updatedAt": 1798392742351,
+          "updatedAt": 1798392763600,
           "kind": "TV Сериал",
           "title": "История о перекуре за супермаркетом",
           "origTitle": "Super no Ura de Yani Suu Futari",
@@ -4470,13 +4470,13 @@
               "releaseYear": 2026,
               "episodes": 12,
               "epMinutes": 24,
-              "date": "2026",
+              "date": "27.12.2026",
               "note": ""
             }
           ],
           "watched": [
             {
-              "date": "2026",
+              "date": "27.12.2026",
               "note": "Сезон 1"
             }
           ]
